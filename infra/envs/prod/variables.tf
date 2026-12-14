@@ -69,3 +69,8 @@ variable "log_retention_days" {
   type    = number
   default = 14
 }
+
+variable "aws_account_id" {
+  description = "ID da conta AWS pessoal (12 digitos). O Terraform recusa rodar em qualquer outra conta."
+  type        = string
+}

@@ -26,7 +26,8 @@ terraform {
 }
 
 provider "aws" {
-  region = var.region
+  region              = var.region
+  allowed_account_ids = [var.aws_account_id]
   default_tags {
     tags = {
       Project     = var.project
@@ -39,8 +40,9 @@ provider "aws" {
 
 # CloudFront exige WAF e certificados do ACM em us-east-1.
 provider "aws" {
-  alias  = "us_east_1"
-  region = "us-east-1"
+  alias               = "us_east_1"
+  region              = "us-east-1"
+  allowed_account_ids = [var.aws_account_id]
   default_tags {
     tags = {
       Project     = var.project
