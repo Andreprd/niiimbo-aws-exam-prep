@@ -118,3 +118,7 @@ Projeto independente, sem vínculo com a Amazon Web Services. AWS e os nomes das
 ## Contribuindo
 
 Encontrou um erro em alguma questão? Veja o [guia de contribuição](CONTRIBUTING.md) e abra uma issue.
+
+## Status
+
+Em fase de testes. O próximo passo é publicar a plataforma na AWS com domínio próprio.
