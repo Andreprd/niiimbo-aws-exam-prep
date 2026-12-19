@@ -14,11 +14,11 @@ Faça na ordem. Cada etapa diz o que você vai ver quando der certo.
 1. Crie uma conta AWS **pessoal** (não use a da empresa). Use um e-mail seu.
 2. Na criação, escolha o plano **Paid**. Ele também recebe os créditos de boas-vindas e as cotas sempre gratuitas, e é o que permite usar o plano de preço fixo gratuito do CloudFront. O plano Free fecha a conta depois de 6 meses.
 3. Ative **MFA** no usuário root e não use mais o root no dia a dia.
-4. Crie um usuário de administração pelo **IAM Identity Center** e configure a CLI:
+4. Crie um usuário IAM de administração, com MFA, e faça login na CLI com `aws login` (AWS CLI 2.32 ou mais nova). Evite o IAM Identity Center: ele exige o AWS Organizations, e isso encerra os créditos do plano gratuito.
    ```bash
-   aws configure sso      # siga as instruções
-   aws sts get-caller-identity --profile <seu-perfil>
-   export AWS_PROFILE=<seu-perfil>
+   aws login --profile niiimbo   # abre o navegador para entrar na conta
+   aws sts get-caller-identity --profile niiimbo
+   export AWS_PROFILE=niiimbo   # no PowerShell: $env:AWS_PROFILE="niiimbo"
    ```
 5. Antes de qualquer recurso, crie no console um **AWS Budget** de US$ 5 com alerta por e-mail. O Terraform cria outro depois, mas este protege desde o primeiro minuto.
 
