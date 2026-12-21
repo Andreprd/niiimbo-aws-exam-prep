@@ -52,6 +52,7 @@ module "edge" {
   domain_name    = var.domain_name
   hosted_zone_id = var.hosted_zone_id
   enable_waf     = var.enable_waf
+  site_enabled   = var.site_enabled
 }
 
 module "observability" {

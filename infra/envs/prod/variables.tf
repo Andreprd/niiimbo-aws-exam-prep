@@ -74,3 +74,9 @@ variable "aws_account_id" {
   description = "ID da conta AWS pessoal (12 digitos). O Terraform recusa rodar em qualquer outra conta."
   type        = string
 }
+
+variable "site_enabled" {
+  description = "false desliga o link publico do site; a infraestrutura continua criada."
+  type        = bool
+  default     = true
+}

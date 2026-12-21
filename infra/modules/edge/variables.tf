@@ -51,3 +51,9 @@ variable "price_class" {
   type        = string
   default     = "PriceClass_All"
 }
+
+variable "site_enabled" {
+  description = "Liga ou desliga o link publico do site (distribuicao do CloudFront)."
+  type        = bool
+  default     = true
+}

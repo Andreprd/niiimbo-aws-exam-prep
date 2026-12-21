@@ -221,7 +221,7 @@ resource "aws_acm_certificate_validation" "this" {
 # ---------- Distribuição ----------
 
 resource "aws_cloudfront_distribution" "this" {
-  enabled             = true
+  enabled             = var.site_enabled
   comment             = "${var.name} - site e API"
   is_ipv6_enabled     = true
   http_version        = "http2and3"
