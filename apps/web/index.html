@@ -345,6 +345,11 @@ td.num{font-variant-numeric:tabular-nums;font-weight:600}
 .cert .best{margin-top:0}
 .certs{grid-template-columns:repeat(3,minmax(0,1fr));max-width:calc(75% + 4px)}
 @media (max-width:1100px){.certs{grid-template-columns:repeat(auto-fill,minmax(260px,1fr));max-width:none}}
+.certs{grid-template-columns:repeat(3,minmax(0,250px));max-width:none;gap:28px}
+@media (max-width:900px){.certs{grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:20px}}
+.cert{padding:18px;gap:11px}
+.cert .code{font-size:1.75rem;white-space:nowrap}
+.cert .seal{width:52px;height:52px}
 </style>
 </head>
 <body>
