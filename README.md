@@ -122,3 +122,7 @@ Encontrou um erro em alguma questão? Veja o [guia de contribuição](CONTRIBUTI
 ## Status
 
 Em fase de testes. O próximo passo é publicar a plataforma na AWS com domínio próprio.
+
+## Status
+
+Em fase de testes. O próximo passo é publicar a plataforma na AWS com domínio próprio.
